@@ -10,7 +10,7 @@ Its standout feature is the **personal welcome**, with **one link per new hire**
 
 This repository is a small, complete template. It runs on your computer in a few minutes with only your Spatius API key and App ID. It is for HR and people teams, founders, HR tech and intranet products, and for developers who want an avatar to speak a personalised message built from a template and data.
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/spatius-ai/meet-the-ceo)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/spatius-templates/meet-the-ceo)
 
 ## Why this matters
 
@@ -117,7 +117,7 @@ Spatius's official examples show how to connect an avatar (Direct, LiveKit, Agor
 You need Node 20.3 or newer and a Spatius account, for an API key and App ID from [app.spatius.ai](https://app.spatius.ai). You also need a browser with WebGPU or WebGL2, and a microphone if you want to speak.
 
 ```sh
-git clone https://github.com/spatius-ai/meet-the-ceo
+git clone https://github.com/spatius-templates/meet-the-ceo
 cd meet-the-ceo
 cp .env.example .env      # paste SPATIUS_API_KEY and SPATIUS_APP_ID
 npm install
